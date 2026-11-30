@@ -17,7 +17,9 @@
 | **家长进课堂课件制作** `parent-classroom-ppt` | 讨论选题、使用对象、记忆钩子与互动；确认大纲和代表性样张，再制作整套课件、逐字稿、教案与配套资料。 |
 | **课堂课件验收与交付** `classroom-ppt-delivery` | 核对最终 PPT、备注、TXT、教案和附件的版本；检查页面、互动及交付清单，定位问题并在授权范围内修复。 |
 
-插件版本：**1.2.2**。插件名：`parent-classroom-toolkit`。目录源名称：`my-classroom-plugins`。
+插件版本：**1.2.4**。插件名：`parent-classroom-toolkit`。目录源名称：`my-classroom-plugins`。
+
+当前版本：逐页讲稿需自然衔接并整篇顺读；商品图直接复用已有正式逐页图，只列选页、现有路径与上传顺序，不拼接或另行生成。笔记图仍按故事与真实内页展示。
 
 ## 适合谁
 
@@ -105,3 +107,4 @@ codex plugin marketplace upgrade my-classroom-plugins
 ## 仓库内容
 
 仓库包含流程、规范、空白模板和核验脚本，不附带在售课件。项目结构参照 [OpenAI 插件打包说明](https://developers.openai.com/plugins/build/plugins)。
+
