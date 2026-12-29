@@ -17,9 +17,13 @@
 | **家长进课堂课件制作** `parent-classroom-ppt` | 讨论选题、使用对象、记忆钩子与互动；确认大纲和代表性样张，再制作整套课件、逐字稿、教案与配套资料。 |
 | **课堂课件验收与交付** `classroom-ppt-delivery` | 核对最终 PPT、备注、TXT、教案和附件的版本；检查页面、互动及交付清单，定位问题并在授权范围内修复。 |
 
-插件版本：**1.2.4**。插件名：`parent-classroom-toolkit`。目录源名称：`my-classroom-plugins`。
+插件版本：**1.2.5**。插件名：`parent-classroom-toolkit`。目录源名称：`my-classroom-plugins`。
 
-当前版本：逐页讲稿需自然衔接并整篇顺读；商品图直接复用已有正式逐页图，只列选页、现有路径与上传顺序，不拼接或另行生成。笔记图仍按故事与真实内页展示。
+每次成品交付前，按[制作与交付 SOP](docs/课件制作与交付SOP.md)从讲者、孩子、老师三个视角走课。逐项核对视觉、主线、互动、讲稿、适龄与生活真实性、实际使用，记录具体依据与未实测项。整套交付核对最终版本，局部修改复查改动及关联项。
+
+[查看质量检查清单 v0.6](plugins/parent-classroom-toolkit/skills/classroom-ppt-delivery/assets/质量检查清单_v0.6.txt) · [查看验收方法](plugins/parent-classroom-toolkit/skills/classroom-ppt-delivery/references/verification.md#三方试走与六项检查)
+
+逐页讲稿需自然衔接并整篇顺读。商品图直接复用已有正式逐页图，只列选页、现有路径与上传顺序，不拼接或另行生成。笔记图仍按故事与真实内页展示。
 
 ## 适合谁
 
